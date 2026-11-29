@@ -1,0 +1,12 @@
+{
+  "district": "Ratnagiri",
+  "district_lgd_code": "492",
+  "source_name": "Maharashtra Common Village Master (MAH LGD)",
+  "source_url": "https://mahavillages.mahabhumi.gov.in/all_list.php",
+  "district_official_source": "https://ratnagiri.gov.in/en/administrative-setup/",
+  "data_status": "pending_import_and_verification",
+  "total_villages_official_district_site": 1543,
+  "total_villages_lgd_directory": 1540,
+  "notice": "अधिकृत जिल्हा संकेतस्थळ व MAH LGD पोर्टलवर दर्शविलेल्या एकूण संख्येत फरक आहे. त्यामुळे संपूर्ण गावांची यादी थेट अधिकृत LGD नोंदीतून आयात व पडताळणी केल्याशिवाय प्रकाशित करू नये.",
+  "items": []
+}
