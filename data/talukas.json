@@ -71,11 +71,11 @@
       "census_code": "04270",
       "lgd_code": "4270",
       "description": "",
-      "villages_count": null,
+      "villages_count": 122,
       "population": null,
       "official_website": "",
       "source_url": "https://mahavillages.mahabhumi.gov.in/all_list.php",
-      "last_verified": null,
+      "last_verified": "2026-11-29",
       "status": "active"
     },
     {
