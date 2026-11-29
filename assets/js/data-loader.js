@@ -1,0 +1,1 @@
+(function(){const cache=new Map();window.AppData={async get(file){if(cache.has(file))return cache.get(file);const response=await fetch('data/'+file+'.json',{cache:'no-cache'});if(!response.ok)throw new Error('डेटा लोड झाला नाही: '+file);const data=await response.json();cache.set(file,data);return data;},clear(){cache.clear();}};})();
