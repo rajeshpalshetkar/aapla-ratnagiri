@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="mr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>गावांची अधिकृत यादी आयात | आपला रत्नागिरी</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/responsive.css">
+<style>
+.import-wrap{max-width:900px;margin:32px auto;padding:20px}.panel{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:22px;margin:16px 0}.steps li{margin:9px 0}.muted{color:#64748b}.status{padding:12px;border-radius:8px;background:#f1f5f9;margin-top:12px;white-space:pre-wrap}.status.ok{background:#ecfdf5;color:#065f46}.status.err{background:#fef2f2;color:#991b1b}button{padding:11px 18px;border:0;border-radius:8px;background:#12345a;color:#fff;cursor:pointer}input{margin:12px 0;max-width:100%}
+</style>
+</head>
+<body>
+<main class="import-wrap">
+<a href="../index.html">← मुख्यपृष्ठ</a>
+<h1>गावांची अधिकृत यादी आयात</h1>
+<p class="muted">ही प्रशासकीय डेटा-तयारी सुविधा आहे. अपलोड केलेली फाईल ब्राउझरमध्येच प्रक्रिया होते; कोणताही डेटा सर्व्हरवर पाठवला जात नाही.</p>
+<section class="panel">
+<h2>१. अधिकृत JSON फाईल निवडा</h2>
+<p>MAH LGD च्या Village Directory / Webservices मधून मिळालेली JSON फाईल निवडा. फाईलमध्ये <code>districtcode</code>, <code>subdistrictcode</code>, <code>villagecode</code>, <code>villagenameenglish</code> आणि <code>villagelocalname</code> अशी फील्ड्स अपेक्षित आहेत.</p>
+<input type="file" id="sourceFile" accept=".json,application/json">
+<div id="status" class="status">अद्याप फाईल निवडलेली नाही.</div>
+</section>
+<section class="panel">
+<h2>२. प्रक्रिया आणि पडताळणी</h2>
+<ul class="steps">
+<li>फक्त Ratnagiri जिल्हा LGD कोड <b>492</b> असलेल्या नोंदी निवडल्या जातील.</li>
+<li>९ तालुक्यांचे LGD कोड वापरून नोंदी जोडल्या जातील.</li>
+<li>गावाचा LGD कोड नसलेली किंवा अज्ञात तालुका कोड असलेली नोंद वगळली जाईल व अहवालात दाखवली जाईल.</li>
+<li>डुप्लिकेट गाव कोड तपासले जातील.</li>
+</ul>
+<button id="processBtn" disabled>JSON तपासा व तयार करा</button>
+<button id="downloadBtn" disabled>तयार villages.json डाउनलोड करा</button>
+</section>
+<section class="panel">
+<h2>३. GitHub मध्ये अपडेट</h2>
+<p>डाउनलोड झालेली <code>villages.json</code> फाईल GitHub Repository मधील <code>data/villages.json</code> या जुन्या फाईलच्या जागी अपलोड करा. त्यानंतर Commit changes करा.</p>
+<p><a href="https://github.com/rajeshpalshetkar/aapla-ratnagiri/tree/main/data" target="_blank" rel="noopener">GitHub मधील data फोल्डर उघडा</a></p>
+</section>
+<section class="panel">
+<h2>डेटा स्रोत</h2>
+<p><a href="https://mahavillages.mahabhumi.gov.in/all_list.php" target="_blank" rel="noopener">MAH LGD – महाराष्ट्र गाव निर्देशिका</a></p>
+<p><a href="https://mahavillages.mahabhumi.gov.in/pdf/LGD%20WebServices.pdf" target="_blank" rel="noopener">MAH LGD Web Services दस्तऐवज</a></p>
+<p class="muted">अधिकृत जिल्हा संकेतस्थळावर १,५४३ तर MAH LGD यादीत १,५४० गावांची संख्या दिसते. आयातीनंतर प्रत्यक्ष नोंदींची संख्या वगळलेल्या नोंदींसह तपासणे आवश्यक आहे.</p>
+</section>
+</main>
+<script src="../assets/js/village-import.js"></script>
+</body></html>
