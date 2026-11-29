@@ -1,9 +1,15 @@
 (()=>{'use strict';
 const feeds=[
- {name:'Google News – रत्नागिरी',url:'https://news.google.com/rss/search?q=रत्नागिरी+जिल्हा&hl=mr-IN&gl=IN&ceid=IN:mr'},
- {name:'Google News – Ratnagiri',url:'https://news.google.com/rss/search?q=Ratnagiri+Maharashtra&hl=en-IN&gl=IN&ceid=IN:en'},
- {name:'Ratnagirikar',url:'https://ratnagirikar.com/category/ratnagiri/feed/'},
- {name:'Sakal – Ratnagiri',url:'https://www.esakal.com/topic/ratnagiri'}
+ {name:"Google News – रत्नागिरी जिल्हा",url:"https://news.google.com/rss/search?q=रत्नागिरी+जिल्हा&hl=mr-IN&gl=IN&ceid=IN:mr"},
+ {name:"Google News – Ratnagiri",url:"https://news.google.com/rss/search?q=Ratnagiri+Maharashtra&hl=en-IN&gl=IN&ceid=IN:en"},
+ {name:"ABP माझा – रत्नागिरी",url:"https://marathi.abplive.com/news/ratnagiri/feed"},
+ {name:"रत्नागिरीकर",url:"https://ratnagirikar.com/category/ratnagiri/feed/"},
+ {name:"लोकसत्ता – रत्नागिरी",url:"https://news.google.com/rss/search?q=site%3Aloksatta.com%2Fabout%2Fratnagiri+OR+site%3Aloksatta.com%2Fabout%2Fratnagiri-district&hl=mr-IN&gl=IN&ceid=IN%3Amr"},
+ {name:"महाराष्ट्र टाइम्स – रत्नागिरी",url:"https://news.google.com/rss/search?q=site%3Amaharashtratimes.com%2Fmaharashtra%2Fratnagiri&hl=mr-IN&gl=IN&ceid=IN%3Amr"},
+ {name:"रत्नागिरी Live",url:"https://news.google.com/rss/search?q=site%3Aratnagirilive.in+रत्नागिरी&hl=mr-IN&gl=IN&ceid=IN%3Amr"},
+ {name:"Digikokan",url:"https://news.google.com/rss/search?q=site%3Adigikokan.com+रत्नागिरी&hl=mr-IN&gl=IN&ceid=IN%3Amr"},
+ {name:"कोकण Today",url:"https://news.google.com/rss/search?q=site%3Akonkantoday.com+रत्नागिरी&hl=mr-IN&gl=IN&ceid=IN%3Amr"},
+ {name:"नवराष्ट्र – रत्नागिरी",url:"https://news.google.com/rss/search?q=site%3Anavarashtra.com%2Fmaharashtra%2Fratnagiri&hl=mr-IN&gl=IN&ceid=IN%3Amr"}
 ];
 const proxy='https://api.rss2json.com/v1/api.json?rss_url=';
 const districtTerms=['रत्नागिरी','ratnagiri','चिपळूण','चिपळुन','दापोली','खेड','गुहागर','संगमेश्वर','लांजा','राजापूर','राजापुर','मंडणगड','मंडणगड','देवरुख','देवरूख','पावस','गणपतीपुळे','गणपतीपुळे','चिपळूण'];
