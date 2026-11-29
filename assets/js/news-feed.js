@@ -1,15 +1,21 @@
 (()=>{'use strict';
 const feeds=[
- {name:"Google News – रत्नागिरी जिल्हा",url:"https://news.google.com/rss/search?q=रत्नागिरी+जिल्हा&hl=mr-IN&gl=IN&ceid=IN:mr"},
- {name:"Google News – Ratnagiri",url:"https://news.google.com/rss/search?q=Ratnagiri+Maharashtra&hl=en-IN&gl=IN&ceid=IN:en"},
- {name:"ABP माझा – रत्नागिरी",url:"https://marathi.abplive.com/news/ratnagiri/feed"},
- {name:"रत्नागिरीकर",url:"https://ratnagirikar.com/category/ratnagiri/feed/"},
- {name:"लोकसत्ता – रत्नागिरी",url:"https://news.google.com/rss/search?q=site%3Aloksatta.com%2Fabout%2Fratnagiri+OR+site%3Aloksatta.com%2Fabout%2Fratnagiri-district&hl=mr-IN&gl=IN&ceid=IN%3Amr"},
- {name:"महाराष्ट्र टाइम्स – रत्नागिरी",url:"https://news.google.com/rss/search?q=site%3Amaharashtratimes.com%2Fmaharashtra%2Fratnagiri&hl=mr-IN&gl=IN&ceid=IN%3Amr"},
- {name:"रत्नागिरी Live",url:"https://news.google.com/rss/search?q=site%3Aratnagirilive.in+रत्नागिरी&hl=mr-IN&gl=IN&ceid=IN%3Amr"},
- {name:"Digikokan",url:"https://news.google.com/rss/search?q=site%3Adigikokan.com+रत्नागिरी&hl=mr-IN&gl=IN&ceid=IN%3Amr"},
- {name:"कोकण Today",url:"https://news.google.com/rss/search?q=site%3Akonkantoday.com+रत्नागिरी&hl=mr-IN&gl=IN&ceid=IN%3Amr"},
- {name:"नवराष्ट्र – रत्नागिरी",url:"https://news.google.com/rss/search?q=site%3Anavarashtra.com%2Fmaharashtra%2Fratnagiri&hl=mr-IN&gl=IN&ceid=IN%3Amr"}
+ {name:'Google News – रत्नागिरी जिल्हा',url:'https://news.google.com/rss/search?q=रत्नागिरी+जिल्हा&hl=mr-IN&gl=IN&ceid=IN:mr'},
+ {name:'Google News – Ratnagiri',url:'https://news.google.com/rss/search?q=Ratnagiri+Maharashtra&hl=en-IN&gl=IN&ceid=IN:en'},
+ {name:'ABP माझा – रत्नागिरी',url:'https://marathi.abplive.com/news/ratnagiri/feed'},
+ {name:'Mi Marathi News Live – रत्नागिरी',url:'https://mimarathinewslive.in/rss/category/रत्नागिरी'},
+ {name:'रत्नागिरीकर',url:'https://ratnagirikar.com/category/ratnagiri/feed/'},
+ {name:'कोकण Today',url:'https://konkantoday.com/feed/'},
+ {name:'Ratnagiri Live',url:'https://ratnagirilive.in/feed/'},
+ {name:'Digi Kokan',url:'https://digikokan.com/feed/'},
+ {name:'Google News – Ratnagiri Live',url:'https://news.google.com/rss/search?q=site%3Aratnagirilive.in+रत्नागिरी&hl=mr-IN&gl=IN&ceid=IN:mr'},
+ {name:'Google News – Digi Kokan',url:'https://news.google.com/rss/search?q=site%3Adigikokan.com+रत्नागिरी&hl=mr-IN&gl=IN&ceid=IN:mr'},
+ {name:'Google News – Konkan Today',url:'https://news.google.com/rss/search?q=site%3Akonkantoday.com+रत्नागिरी&hl=mr-IN&gl=IN&ceid=IN:mr'},
+ {name:'Google News – Kokan Online',url:'https://news.google.com/rss/search?q=site%3Akokanonline.com+रत्नागिरी&hl=mr-IN&gl=IN&ceid=IN:mr'},
+ {name:'Google News – Loksatta Ratnagiri',url:'https://news.google.com/rss/search?q=site%3Aloksatta.com+रत्नागिरी&hl=mr-IN&gl=IN&ceid=IN:mr'},
+ {name:'Google News – Maharashtra Times Ratnagiri',url:'https://news.google.com/rss/search?q=site%3Amaharashtratimes.com+रत्नागिरी&hl=mr-IN&gl=IN&ceid=IN:mr'},
+ {name:'Google News – Sakal Ratnagiri',url:'https://news.google.com/rss/search?q=site%3Aesakal.com+रत्नागिरी&hl=mr-IN&gl=IN&ceid=IN:mr'},
+ {name:'Google News – Lokmat Ratnagiri',url:'https://news.google.com/rss/search?q=site%3Alokmat.com+रत्नागिरी&hl=mr-IN&gl=IN&ceid=IN:mr'}
 ];
 const proxy='https://api.rss2json.com/v1/api.json?rss_url=';
 const districtTerms=['रत्नागिरी','ratnagiri','चिपळूण','चिपळुन','दापोली','खेड','गुहागर','संगमेश्वर','लांजा','राजापूर','राजापुर','मंडणगड','मंडणगड','देवरुख','देवरूख','पावस','गणपतीपुळे','गणपतीपुळे','चिपळूण'];
