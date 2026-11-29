@@ -1,9 +1,14 @@
 # आपला रत्नागिरी
 
-रत्नागिरी जिल्ह्यासाठी HTML, CSS, JavaScript आणि JSON आधारित डिजिटल माहिती केंद्र.
+रत्नागिरी जिल्ह्यासाठी HTML, CSS, JavaScript आणि JSON आधारित responsive digital information app.
 
-प्रारंभिक आवृत्तीची रचना तयार होत आहे. मुख्य तंत्रज्ञान: HTML5, CSS3, Vanilla JavaScript, स्वतंत्र JSON डेटा फाईल्स आणि PWA.
+## स्थानिक चाचणी
+JSON fetch वापरले असल्याने file:// मधून उघडू नका. टर्मिनलमध्ये `python -m http.server 8000` चालवा आणि http://localhost:8000 उघडा.
 
-स्थानिक चाचणीसाठी `python -m http.server 8000` चालवा आणि `http://localhost:8000` उघडा.
+## GitHub Pages
+Settings → Pages → Deploy from a branch → main → /(root).
 
-हा स्वतंत्र सार्वजनिक माहिती प्रकल्प आहे; शासकीय अधिकृत संकेतस्थळ नाही. अधिकृत सेवांसाठी https://ratnagiri.gov.in/ पहा.
+## डेटा
+`data/` मधील JSON फाईल्स स्वतंत्रपणे अपडेट करा. शक्यतो प्रत्येक नोंदीला अधिकृत source_url आणि last_verified द्या. पडताळणी न झालेली माहिती प्रकाशित करू नका.
+
+हा स्वतंत्र सार्वजनिक माहिती प्रकल्प आहे; शासकीय अधिकृत पोर्टल नाही.

@@ -1,0 +1,11 @@
+{
+  "name": "आपला रत्नागिरी",
+  "short_name": "रत्नागिरी",
+  "lang": "mr-IN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbfaf7",
+  "theme_color": "#123452",
+  "icons": []
+}

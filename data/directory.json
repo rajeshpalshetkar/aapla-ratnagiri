@@ -2,28 +2,23 @@
   "items": [
     {
       "name": "जिल्हाधिकारी कार्यालय, रत्नागिरी",
-      "category": "सरकारी कार्यालय",
+      "type": "सरकारी कार्यालय",
       "href": "pages/government.html"
     },
     {
       "name": "जिल्हा शासकीय रुग्णालय, रत्नागिरी",
-      "category": "आरोग्य",
+      "type": "आरोग्य",
       "href": "pages/health.html"
     },
     {
       "name": "गणपतीपुळे",
-      "category": "पर्यटन स्थळ",
+      "type": "पर्यटन स्थळ",
       "href": "pages/tourism.html"
     },
     {
       "name": "रत्नागिरी रेल्वे स्थानक",
-      "category": "वाहतूक",
+      "type": "वाहतूक",
       "href": "pages/transport.html"
-    },
-    {
-      "name": "रत्नागिरी पोलीस",
-      "category": "आपत्कालीन संपर्क",
-      "href": "pages/emergency.html"
     }
   ]
 }
